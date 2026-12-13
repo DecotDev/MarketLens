@@ -1,0 +1,24 @@
+export interface Product {
+  id: number | string;
+  title: string;
+  description: string;
+  category: string;
+  price: number;
+  rating: number;
+  stock: number;
+  thumbnail?: string;
+  brand?: string;
+}
+
+export interface ProductsResponse {
+  products: Product[];
+  total: number;
+  skip: number;
+  limit: number;
+}
+
+export interface ProductFilters {
+  category: string;
+  minPrice: string;
+  maxPrice: string;
+}
