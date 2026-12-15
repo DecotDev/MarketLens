@@ -27,7 +27,7 @@ export function ProductCard({
     <article className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-xs transition duration-200 hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-lg">
       <div>
         <Link href={`/products/${product.id}`} className="block">
-          <div className="relative flex h-48 w-full items-center justify-center overflow-hidden bg-gradient-to-b from-slate-50 to-slate-100/90 p-4">
+          <div className="relative flex h-48 w-full items-center justify-center overflow-hidden bg-linear-to-b from-slate-50 to-slate-100/90 p-4">
             <span className="absolute top-3 left-3 rounded-full bg-white/90 px-2.5 py-0.5 text-[11px] font-semibold capitalize text-indigo-700 shadow-2xs backdrop-blur-xs">
               {product.category}
             </span>
