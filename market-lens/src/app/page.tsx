@@ -24,23 +24,29 @@ export default async function HomePage() {
   }
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
-        <div>
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900">
-            Product Catalog
-          </h1>
-          <p className="mt-1 text-sm text-slate-600">
-            Initial dataset loaded via Server Component with ISR (60s
-            revalidation) from DummyJSON.
-          </p>
+    <div className="space-y-8">
+      <section className="relative overflow-hidden rounded-2xl border border-slate-200/80 bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 p-6 text-white shadow-sm sm:p-8">
+        <div className="relative z-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+          <div className="space-y-2">
+            <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-indigo-200 ring-1 ring-white/15">
+              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+              Server Component • ISR 60s Revalidation
+            </div>
+            <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">
+              Explore the Product Catalog
+            </h1>
+            <p className="max-w-2xl text-sm text-slate-300">
+              Browse curated items from DummyJSON, filter instantaneously by
+              category or price range, and sign in to edit or manage inventory.
+            </p>
+          </div>
         </div>
-      </div>
+      </section>
 
       {loadError ? (
         <div
           role="alert"
-          className="rounded-lg border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800"
+          className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800"
         >
           {loadError}
         </div>
