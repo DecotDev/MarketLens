@@ -28,7 +28,7 @@
 1. Clone the repository and enter the project directory:
    ```bash
    git clone https://github.com/DecotDev/MarketLens.git
-   cd market-lens
+   cd MarketLens/market-lens
    ```
 
 2. Install dependencies:
