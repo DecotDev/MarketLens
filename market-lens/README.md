@@ -27,7 +27,7 @@
 
 1. Clone the repository and enter the project directory:
    ```bash
-   git clone <YOUR_GITHUB_REPOSITORY_URL>
+   git clone https://github.com/DecotDev/MarketLens.git
    cd market-lens
    ```
 
