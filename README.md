@@ -39,7 +39,7 @@
 
 1. Clone the repository and enter the project directory:
    ```bash
-   git clone [https://github.com/DecotDev/MarketLens.git](https://github.com/DecotDev/MarketLens.git)
+   git clone (https://github.com/DecotDev/MarketLens.git)
    cd MarketLens
    ```
 
@@ -59,7 +59,7 @@
      ```
    Make sure `.env.local` contains:
    ```env
-   NEXT_PUBLIC_API_URL=[https://dummyjson.com](https://dummyjson.com)
+   NEXT_PUBLIC_API_URL=(https://dummyjson.com)
    ```
 
 4. Start the development server:
@@ -67,7 +67,7 @@
    npm run dev
    ```
 
-5. Open [http://localhost:3000](http://localhost:3000) in your browser.
+5. Open (http://localhost:3000) in your browser.
 
 ### Quality Checks
 
