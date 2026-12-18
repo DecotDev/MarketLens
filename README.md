@@ -86,7 +86,7 @@ npm run build
 
 ## Demo Video 
 
-- **Video Link:** `[Insert YouTube / Google Drive / Loom link here before final submission]`
+- **Video Link:** `https://youtu.be/nHZaNTfChqY`
 
 The walkthrough covers:
 1. Cloning the repository, installing dependencies, and configuring `.env.local`.
